@@ -1,0 +1,279 @@
+<!DOCTYPE html>
+<html lang="ru">
+
+<head>
+     <link rel="preconnect" href="https://fonts.google.com/">
+    <style>
+       @import url('https://fonts.googleapis.com/css2?family=Roboto:ital,wght@0,100..900;1,100..900&display=swap');
+        
+    </style>
+    <link rel="stylesheet" href="assets/styles/normalize.css">
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Главная страница</title>
+    <link rel="stylesheet" href="assets/styles/style.css">
+</head>
+</head>
+
+<body>
+
+    <!-- Шапка сайта с логотипом и панелью навигации -->
+    <header>
+
+        <div class="logo">
+            <a href="index.html">
+                <img class="logo" src="assets/img/logo.png" alt="Главная">
+            </a>
+        </div>
+
+        <nav>
+            <ul>
+                <li><a href="cakes.html">Готовые торты</a></li>
+                <li><a href="filling.html">Начинка</a></li>
+                <li><a href="delivery.html">Доставка</a></li>
+                <li><a href="index.html#feedback">Контакты</a></li>
+            </ul>
+        
+        </nav>
+
+    </header>
+
+    <!-- Секция для рекламного баннера -->
+    <section class="banner">
+
+        <div class="content">
+            <h1>ДОМАШНЯЯ КОНДИТЕРСКАЯ</h1>
+            <h2>СДЕЛАНО С ЛЮБОВЬЮ</h2>
+        </div>
+
+    </section>
+
+    <!-- Секция Наши преимущества -->
+    <section class="advantages">
+
+        <div class="content">
+
+            <div class="advantage">
+                <img src="assets/img/icons/icon-1.png" alt="Натуральные продукты">
+                <p>Только<br> натуральные продукты</p>
+            </div>
+            <div class="advantage">Без консервантов,<br> срок хранения 48 часов</div>
+            <div class="advantage">Индивидуальный дизайн</div>
+            <div class="advantage">Разнообразие<br> вкусов в одном торте</div>
+
+        </div>
+
+    </section>
+
+    <!-- Секция для выбора услуги -->
+    <section class="select">
+        <h2>А ЧЕГО ЖЕЛАЕТЕ ВЫ?</h2>
+
+        <div class="content">
+
+            <div class="select_cakes">
+
+                <div class="select_cake">
+                    <img src="assets/img/select-cake-1.png" alt="Выбрать готовый торт">
+                    <a href="cakes.html">ВЫБРАТЬ ГОТОВЫЙ</a>
+                </div>
+                <div class="select_cake">
+                    <img src="assets/img/select-cake-2.png" alt="Создать готовый торт">
+                    <a href="filling.html">СОЗДАТЬ СВОЙ</a>
+                </div>
+
+            </div>
+
+        </div>
+
+    </section>
+
+    <!-- Секция для выбора блока о компании -->
+    <section class="about">
+
+        <p>Меня зовут Екатерина - я профессиональный кондитер и хозяйка Моей
+            Сладости.</p>
+        <p>Мой девиз - честная и открытая работа, индивидуальный подход.</p>
+        <p>В моих тортиках только натуральные ингредиенты и качественные
+            продукты.</p>
+
+        <div class="about_wrap">
+
+            <div class="about_text"></div>
+
+        </div>
+
+    </section>
+
+    <!-- Секция для отзывов клиентов -->
+    <section class="reviews">
+
+        <div class="content">
+
+
+            <div class="review">
+
+                <div class="review_text">
+                    <blockquote>
+                        <img src="assets/img/review-1.png" alt="Пользователь 1">
+                        1. Внимательное отношение к клиенту, вкуснющий торт и некусачие
+                        цены! Огромное спасибо за удовольствие! Екатерине творческих
+                        успехов!
+                    </blockquote>
+                </div>
+
+            </div>
+
+            <div class="review">
+
+                <div class="review_text">
+                    <blockquote>
+                        <img src="assets/img/review-2.png" alt="Пользователь 2">
+                        2. Торт натуральный, выполнен искусно, и подложка лишь
+                        подчеркнула торжественное лакомство! Спасибо и успехов вашему
+                        бизнесу!
+                    </blockquote>
+                </div>
+
+            </div>
+
+            <div class="review">
+
+                <div class="review_text">
+                    <blockquote>
+                        <img src="assets/img/review-3.png" alt="Пользователь 3">
+                        3. Изысканный вкус тортиков не оставил равнодушным ни одного
+                        сотрудника нашего Холдинга! Огромное спасибо за настроение,
+                        сладкую жизнь и превосходный вкус и дизайн Ваших тортов!
+                    </blockquote>
+                </div>
+
+            </div>
+
+        </div>
+
+    </section>
+
+    <!-- Секция для блока обратной связи с клиентом -->
+    <section class="feedback" id="feedback">
+
+        <div class="content">
+
+
+
+
+
+            <form action="answer.html">
+
+                <div class="form_contact">
+
+                    <h2>ГОТОВ К ЗАКАЗУ ИЛИ НЕ МОЖЕШЬ ОПРЕДЕЛИТЬСЯ? ЗВОНИ!</h2>
+                    <a href="tel:+72223332255">
+                        <h3>+7 (222) 333-22-55</h3>
+                    </a>
+                    <h2>ИЛИ ОСТАВЬ НАМ СВОЙ НОМЕР, И МЫ ПЕРЕЗВОНИМ САМИ</h2>
+
+                </div>
+
+                <input id="name" type="text" required pattern="[a-zA-Za-яА-ЯёЁ\-\s]{2,10}" placeholder="Введите Имя">
+                <br><input type="tel" name="tel-number" id="tel-number" title="89041041706" required
+                    pattern="[0-9\+]{,12}" placeholder="Введите Номер Телефона">
+
+                <div class="form_download">
+                    ЕСТЬ ФОТО ПРИМЕРА?
+                    <label for="download">ЗАГРУЖАЙ ЗДЕСЬ</label>
+                    <input type="file" id="download" name="download" accept=".png, .jpg, .jpeg">
+                </div>
+
+                <div class="form_submit">
+                    <input type="checkbox" name="personal" id="personal">
+                    <label for="personal">
+                        Я СОГЛАСЕН НА ОБРАБОТКУ ПЕРСОНАЛЬНЫХ ДАННЫХ
+                    </label>
+                </div>
+                <input type="submit" value="ПООБЩАТЬСЯ">
+        </div>
+
+        </form>
+
+
+
+        </div>
+
+    </section>
+
+
+    <!-- Секция для блока с картой -->
+    <section class="map">
+
+
+        <div class="content">
+
+            <h2>Мы на карте</h2>
+            <iframe
+                src="https://yandex.ru/map-widget/v1/?ll=57.224571%2C65.145095&z=16&pt=57.224571,65.145095,comma&l=map"
+                width="109%" height="400" style="border: 0" allowfullscreen="" loading="lazy"></iframe>
+            <h2>г. Печора, ул. Первомайская, д. 25</h2>
+
+        </div>
+
+    </section>
+
+    <!-- Подвал сайта с контактной информацией -->
+    <footer>
+
+        <div class="content">
+
+            <div class="footer_main">
+
+                <div class="footer_info">
+                    Домашняя кондитерская "Моя сладость" <br>
+                    ИП Иванова Е.И.<br>
+                    Все права защищены
+                </div>
+
+                <div class="footer_social">
+                    <br>Мы в социальных сетях:
+
+                    <br><a href="http://vk.com">ВКонтакте</a><a href="http://vk.com">
+                        <img src="assets/img/icons/icon_5.png" alt="ВКонтакте" width="50" height="50">
+                    </a>
+                    <br><a href="http://instagram.com">Инстаграм</a><a href="http://instagram.com">
+                        <img src="assets/img/icons/icon_6.png" alt="Инстаграм" width="50" height="50">
+                    </a>
+                </div>
+
+                <div class="footer_menu">
+
+                    <nav>
+                        <ul>
+                            <li><a href="cakes.html">Готовые торты</a></li>
+                            <li><a href="filling.html">Начинка</a></li>
+                            <li><a href="delivery.html">Доставка</a></li>
+                            <li><a href="index.html#feedback">Контакты</a></li>
+                        </ul>
+                    </nav>
+
+                </div>
+
+            </div>
+
+            <div class="footer_add">
+                При создании учебного сайта использовались изображения с портала<br>
+                <a href="http://pixabay.com/ru/">pixabay.com</a><br>
+                Источники вдохновения и текстового содержимого:<br>
+                <a href="http://master-chocolate.ru/">master-chocolate.ru</a> и <a
+                    href="http://www.sorokatort.ru/">www.sorokatort</a>
+            </div>
+
+        </div>
+
+    </footer>
+
+
+
+
+
+</body>
+
+</html>
